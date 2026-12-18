@@ -1,0 +1,8 @@
+KAAH CAKES — PACOTE PARA PUBLICAÇÃO
+
+Este pacote contém o site e as 34 fotos recebidas, organizadas nas pastas usadas pelo HTML.
+
+Página inicial: index.html
+Página especial de Natal: natal.html
+
+Para publicar como site estático, envie a pasta inteira (ou este ZIP) para um serviço de hospedagem como Vercel. Não envie apenas os arquivos HTML: mantenha também as pastas de imagens.
